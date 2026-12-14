@@ -1,3 +1,11 @@
+"""Write the product-photo prompt formula to entry.txt.
+
+The formula locks every photographic decision as a fill-in slot
+(product, surface, backdrop, angle, distance, lens, aperture, key
+light, fill ratio, shadow, Kelvin, style) and shows one filled
+example, so a seller swaps one or two words per new product.
+"""
+
 import os
 
 ENTRY = (
